@@ -1,1 +1,1 @@
-![Tela inicial](./a-tecnologia-es-o-reflexo-do-dia-dia.png)
+<img src="./a-tecnologia-es-o-reflexo-do-dia-dia.png" alt="Há uma estranha simbiose nessa colagem: de um lado, a tecnologia, fria, geométrica e inquieta; do outro, a natureza, orgânica, imperfeita e silenciosamente resistente." width="300"  align="right">
