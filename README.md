@@ -2,7 +2,9 @@
 
 Repensando como pessoas desenham regras de negócio para ERPs e CRMs com [aFIRMA](https://github.com/matheusbragaalmeida/aFIRMA).
 
-Criei o [mysong](https://github.com/matheusbragaalmeida/mysong) para ouvir música no terminal, de graça e sem anúncios.
+Desenvolvi o [mysong](https://github.com/matheusbragaalmeida/mysong) para ouvir música no terminal, de graça e sem anúncios.
+
+Para compartilhar minhas artes digitais criei o [Plano Artístico](https://github.com/matheusbragaalmeida/Plano-Artistico). 
 
 *A tecnologia é o reflexo do dia a dia.*
 
