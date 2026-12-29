@@ -6,6 +6,8 @@ Desenvolvi o [mysong](https://github.com/matheusbragaalmeida/mysong) para ouvir 
 
 Para compartilhar minhas artes digitais criei o [Plano Artístico](https://github.com/matheusbragaalmeida/Plano-Artistico). 
 
+Contato: bragaus@outlook.com 
+
 *A tecnologia é o reflexo do dia a dia.*
 
 <br clear="right">
